@@ -43,12 +43,17 @@ it. Until the launcher is signed, you can still play with the mod jar from
 - **Friends and messages.** The **Friends** page shows your Veil friends and whether they're online, in game or
   on a server, lets you chat with them, and answers friend requests. When a message or invite arrives and the
   launcher isn't in front, Windows shows a notification.
+- **Public chat.** **Public chat**, at the top of the Friends page, is one chat for everyone on Veil (the same one
+  as in the game's Social screen). Swearing is fine; slurs, hate speech and links are blocked for everyone, and the
+  chat filter (on by default, Settings → **Chat**) hides other bad stuff with `***`. Hover a message to add, block
+  or report its sender.
 - **Play and join.** When a friend invites you, or is playing on a server, **Play and join** starts Minecraft and
   connects straight to that server.
 - **Gets out of the way.** The launcher hides while you play and comes back when you close the game; the Veil icon
   in the notification area (next to the clock) brings it back anytime.
 
-Friends, messages and invites go through the Veil server. What it stores, and how to get it deleted, is in
+Friends, messages, invites and public chat go through the Veil server. What it stores, and how to get it deleted,
+is in
 [Online features and your data](https://github.com/TheDarkTeri/Veil-Client-Releases#online-features-and-your-data).
 
 ## Updating
