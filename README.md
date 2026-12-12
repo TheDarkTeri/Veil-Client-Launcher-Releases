@@ -37,9 +37,15 @@ it. Until the launcher is signed, you can still play with the mod jar from
   newest Veil Client.
 - **Keeps Veil updated.** Every time you press Play it checks for a new Veil release and swaps it in.
 - **Stays separate** from your normal `.minecraft`: everything lives in `%APPDATA%\.veilclient`.
-- **Makes OptiFine easy.** Settings → **Mods** opens the official OptiFine download page and adds the jar you
-  downloaded with **Add mod…**. That button works for other 1.8.9 Forge mods too. OptiFine isn't included in the
-  launcher, because its license only allows downloading it from optifine.net.
+- **Finds and installs mods.** The **Mods** page (the box button in the sidebar, or **Mods** on Home) lists mods
+  for Minecraft 1.8.9 with Forge from [Modrinth](https://modrinth.com). **Install** puts a mod, and any mods it
+  needs, in your mods folder; files come straight from Modrinth and are checked before they're kept. CurseForge is
+  coming soon. **Installed** lists your mods: **Remove** moves one to the Recycle Bin, and **Add from file…** adds
+  jars you downloaded yourself. The launcher talks to Modrinth directly for this and sends nothing about your
+  account. Mods run code on your PC, so only install ones you trust, and check what the servers you play on allow.
+- **Makes OptiFine easy.** Mods → **Installed** opens the official OptiFine download page, and **Add from file…**
+  adds the jar you downloaded. OptiFine isn't included in the launcher, because its license only allows downloading
+  it from optifine.net.
 - **Friends and messages.** The **Friends** page shows your Veil friends and whether they're online, in game or
   on a server, lets you chat with them, and answers friend requests. When a message or invite arrives and the
   launcher isn't in front, Windows shows a notification.
