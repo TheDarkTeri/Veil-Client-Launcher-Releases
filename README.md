@@ -2,7 +2,7 @@
 
 The easiest way to play [Veil Client](https://github.com/TheDarkTeri/Veil-Client-Releases): install the launcher,
 sign in with Microsoft and press **Play**. It sets up Java 8, Minecraft 1.8.9, Forge and the newest Veil Client by
-itself, and keeps Veil updated.
+itself, and keeps Veil updated. It also plays any other Minecraft version, with Fabric, NeoForge, Forge or none.
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
@@ -12,7 +12,8 @@ itself, and keeps Veil updated.
 
 - Windows 10 or 11, 64-bit
 - A Microsoft account that owns Minecraft: Java Edition
-- About 700 MB of free space (the launcher, Java 8 and the game files)
+- About 700 MB of free space (the launcher, Java 8 and the game files), and about 1 GB more for each other Minecraft
+  version you add
 
 ## Installing
 
@@ -37,13 +38,19 @@ it. Until the launcher is signed, you can still play with the mod jar from
   newest Veil Client.
 - **Keeps Veil updated.** Every time you press Play it checks for a new Veil release and swaps it in.
 - **Stays separate** from your normal `.minecraft`: everything lives in `%APPDATA%\.veilclient`.
+- **Plays other versions too.** The profile picker above **Play** chooses what it starts. **Veil Client** is
+  Minecraft 1.8.9 with Forge and Veil. **New profile** adds any other version: plain Minecraft (Vanilla, from 1.8),
+  Fabric, NeoForge or Forge (from 1.13). The launcher installs the loader and the Java that version needs (8, 17, 21
+  or 25), and each profile keeps its own mods, settings and worlds in `profiles` inside the launcher's folder.
+  Veil's own features are on 1.8.9 for now and come to other versions later. Removing a profile moves its folder to
+  the Recycle Bin.
 - **Finds and installs mods.** The **Mods** page (the box button in the sidebar, or **Mods** on Home) lists mods
-  for Minecraft 1.8.9 with Forge from [Modrinth](https://modrinth.com). **Install** puts a mod, and any mods it
+  for the selected profile's Minecraft version and loader from [Modrinth](https://modrinth.com). **Install** puts a mod, and any mods it
   needs, in your mods folder; files come straight from Modrinth and are checked before they're kept. CurseForge is
-  coming soon. **Installed** lists your mods: **Remove** moves one to the Recycle Bin, and **Add from file…** adds
+  coming soon. **Installed** lists the profile's mods: **Remove** moves one to the Recycle Bin, and **Add from file…** adds
   jars you downloaded yourself. The launcher talks to Modrinth directly for this and sends nothing about your
   account. Mods run code on your PC, so only install ones you trust, and check what the servers you play on allow.
-- **Makes OptiFine easy.** Mods → **Installed** opens the official OptiFine download page, and **Add from file…**
+- **Makes OptiFine easy** for the Veil Client profile. Mods → **Installed** opens the official OptiFine download page, and **Add from file…**
   adds the jar you downloaded. OptiFine isn't included in the launcher, because its license only allows downloading
   it from optifine.net.
 - **Friends and messages.** The **Friends** page shows your Veil friends and whether they're online, in game or
@@ -53,8 +60,8 @@ it. Until the launcher is signed, you can still play with the mod jar from
   as in the game's Social screen). Swearing is fine; slurs, hate speech and links are blocked for everyone, and the
   chat filter (on by default, Settings → **Chat**) hides other bad stuff with `***`. Hover a message to add, block
   or report its sender.
-- **Play and join.** When a friend invites you, or is playing on a server, **Play and join** starts Minecraft and
-  connects straight to that server.
+- **Play and join.** When a friend invites you, or is playing on a server, **Play and join** starts the Veil Client
+  profile and connects straight to that server.
 - **Gets out of the way.** The launcher hides while you play and comes back when you close the game; the Veil icon
   in the notification area (next to the clock) brings it back anytime.
 
