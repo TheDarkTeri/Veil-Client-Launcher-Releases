@@ -42,8 +42,11 @@ it. Until the launcher is signed, you can still play with the mod jar from
   Minecraft 1.8.9 with Forge and Veil. **New profile** adds any other version: plain Minecraft (Vanilla, from 1.8),
   Fabric, NeoForge or Forge (from 1.13). The launcher installs the loader and the Java that version needs (8, 17, 21
   or 25), and each profile keeps its own mods, settings and worlds in `profiles` inside the launcher's folder.
-  Veil's own features are on 1.8.9 for now and come to other versions later. Removing a profile moves its folder to
-  the Recycle Bin.
+  Removing a profile moves its folder to the Recycle Bin.
+- **Veil on Fabric 26.4 too.** Fabric profiles for Minecraft 26.4 come with the Veil mod (the mod menu, HUD,
+  modules, profiles, friends, chat, capes and badges). The launcher installs it together with Fabric API and keeps Veil
+  updated. To play plain Fabric, turn off the **Veil Client mod** switch at the top of the profile's **Mods** page.
+  Other versions get Veil as it comes out for them.
 - **Finds and installs mods.** The **Mods** page (the box button in the sidebar, or **Mods** on Home) lists mods
   for the selected profile's Minecraft version and loader from [Modrinth](https://modrinth.com). **Install** puts a mod, and any mods it
   needs, in your mods folder; files come straight from Modrinth and are checked before they're kept. CurseForge is
