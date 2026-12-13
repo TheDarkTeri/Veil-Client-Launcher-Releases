@@ -6,7 +6,7 @@ itself, and keeps Veil updated. It also plays any other Minecraft version, with 
 
 **NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT.**
 
-**[Download the latest launcher](https://github.com/TheDarkTeri/Veil-Client-Launcher-Releases/releases/latest)**
+**[Download the launcher at veilclient.pages.dev](https://veilclient.pages.dev)**
 
 ## Requirements
 
@@ -17,8 +17,8 @@ itself, and keeps Veil updated. It also plays any other Minecraft version, with 
 
 ## Installing
 
-1. Download `VeilClient-Setup-<version>.exe` from
-   [Releases](https://github.com/TheDarkTeri/Veil-Client-Launcher-Releases/releases/latest).
+1. Download `VeilClient-Setup-<version>.exe` from [veilclient.pages.dev](https://veilclient.pages.dev) (or this page's
+   [Releases](https://github.com/TheDarkTeri/Veil-Client-Launcher-Releases/releases/latest)).
 2. Run it. The launcher isn't code-signed yet, so Windows may show **"Windows protected your PC"**. Click
    **More info**, then **Run anyway**.
 3. Choose **Only for me** (recommended) and click **Install**.
@@ -74,7 +74,7 @@ is in
 - **Veil** updates by itself when you press Play.
 - **The launcher** updates itself from version 0.3.0 on: it downloads new versions in the background, then installs
   them when you click **Update ready · Restart** or close the launcher. On 0.2.0, download the newest installer from
-  Releases and run it once; your login and settings are kept.
+  [veilclient.pages.dev](https://veilclient.pages.dev) and run it once; your login and settings are kept.
 
 ## Uninstalling
 
@@ -83,7 +83,7 @@ delete that folder to remove them too.
 
 ## Only download the launcher from here
 
-The only official launcher downloads are on this page's
+The only official launcher downloads are on [veilclient.pages.dev](https://veilclient.pages.dev) and this page's
 [Releases](https://github.com/TheDarkTeri/Veil-Client-Launcher-Releases/releases). A launcher from anywhere else may
 be modified to steal your account. Nobody from Veil will ever ask for your password.
 
