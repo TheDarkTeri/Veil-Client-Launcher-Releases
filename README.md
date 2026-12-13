@@ -56,6 +56,10 @@ it. Until the launcher is signed, you can still play with the mod jar from
 - **Makes OptiFine easy** for the Veil Client profile. Mods → **Installed** opens the official OptiFine download page, and **Add from file…**
   adds the jar you downloaded. OptiFine isn't included in the launcher, because its license only allows downloading
   it from optifine.net.
+- **Wardrobe.** The **Wardrobe** page (the shirt button in the sidebar) changes your skin and cape: your saved skins
+  with a 3D preview, skin pictures you add or drop on the page, skins copied from other players by name, and your
+  Minecraft capes. Changes go to Mojang with your Minecraft login, the same way the official launcher does it; nothing
+  goes to Veil. The game has the same Wardrobe and uses the same saved skins.
 - **Friends and messages.** The **Friends** page shows your Veil friends and whether they're online, in game or
   on a server, lets you chat with them, and answers friend requests. When a message or invite arrives and the
   launcher isn't in front, Windows shows a notification.
