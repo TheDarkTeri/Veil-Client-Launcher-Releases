@@ -50,9 +50,15 @@ it. Until the launcher is signed, you can still play with the mod jar from
 - **Finds and installs mods.** The **Mods** page (the box button in the sidebar, or **Mods** on Home) lists mods
   for the selected profile's Minecraft version and loader from [Modrinth](https://modrinth.com). **Install** puts a mod, and any mods it
   needs, in your mods folder; files come straight from Modrinth and are checked before they're kept. CurseForge is
-  coming soon. **Installed** lists the profile's mods: **Remove** moves one to the Recycle Bin, and **Add from file…** adds
-  jars you downloaded yourself. The launcher talks to Modrinth directly for this and sends nothing about your
-  account. Mods run code on your PC, so only install ones you trust, and check what the servers you play on allow.
+  coming soon. **Installed** lists the profile's mods: each has a switch to turn it off without deleting it, **Remove**
+  moves one to the Recycle Bin, and **Add from file…** adds jars you downloaded yourself. **Check for updates** looks
+  every mod up on Modrinth (mods you added by hand too) and offers **Update** or **Update all** for the newest version
+  for your Minecraft version, never a beta in place of a full release. The launcher talks to Modrinth directly for
+  this and sends nothing about your account. Mods run code on your PC, so only install ones you trust, and check what
+  the servers you play on allow.
+- **Resource packs and shader packs.** The same page finds packs on Modrinth: pick **Resource packs** or **Shader
+  packs** on the Browse tab, and they install into the profile's own folders. Shader packs are the Iris kind on
+  Fabric, NeoForge and Forge and the OptiFine kind on the Veil Client profile. Turn them on in game.
 - **Makes OptiFine easy** for the Veil Client profile. Mods → **Installed** opens the official OptiFine download page, and **Add from file…**
   adds the jar you downloaded. OptiFine isn't included in the launcher, because its license only allows downloading
   it from optifine.net.
