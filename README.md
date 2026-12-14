@@ -43,8 +43,8 @@ it. Until the launcher is signed, you can still play with the mod jar from
   Fabric, NeoForge or Forge (from 1.13). The launcher installs the loader and the Java that version needs (8, 17, 21
   or 25), and each profile keeps its own mods, settings and worlds in `profiles` inside the launcher's folder.
   Removing a profile moves its folder to the Recycle Bin.
-- **Veil on Fabric 26.4 too.** Fabric profiles for Minecraft 26.4 come with the Veil mod (the mod menu, HUD,
-  modules, profiles, friends, chat, capes and badges). The launcher installs it together with Fabric API and keeps Veil
+- **Veil on Fabric 1.21.11 and 26.4 too.** Fabric profiles for Minecraft 1.21.11 and 26.4 come with the Veil mod
+  (the mod menu, HUD, modules including Crystal PvP ones, profiles, friends, chat, capes and badges). The launcher installs it together with Fabric API and keeps Veil
   updated. To play plain Fabric, turn off the **Veil Client mod** switch at the top of the profile's **Mods** page.
   Other versions get Veil as it comes out for them.
 - **Finds and installs mods.** The **Mods** page (the box button in the sidebar, or **Mods** on Home) lists mods
